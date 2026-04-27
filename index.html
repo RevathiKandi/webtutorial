@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Development Tutorial</title>
+
+    <style>
+        body {
+            font-family: Times New Roman, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #555;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .section {
+            background: pink;
+            margin-bottom: 20px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        button {
+            padding: 10px;
+            background-color: teal;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkcyan;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Web Development Tutorial</h1>
+    <p>Learn HTML, CSS & JavaScript</p>
+</header>
+
+<nav>
+    <a href="#html">HTML</a>
+    <a href="#css">CSS</a>
+    <a href="#js">JavaScript</a>
+</nav>
+
+<div class="container">
+
+    <!-- HTML Section -->
+    <div class="section" id="html">
+        <h2>HTML Topics</h2>
+        <ul>
+            <li>Headings (h1 to h6)</li>
+            <li>Paragraphs (p)</li>
+            <li>Links and Images</li>
+            <li>Lists (ul, ol, li)</li>
+            <li>Forms and Inputs</li>
+            <li>Tables</li>
+            <li>Div and Span</li>
+        </ul>
+    </div>
+
+    <!-- CSS Section -->
+    <div class="section" id="css">
+        <h2>CSS Topics</h2>
+        <ul>
+            <li>Selectors</li>
+            <li>Colors and Backgrounds</li>
+            <li>Box Model</li>
+            <li>Flexbox</li>
+            <li>Grid</li>
+            <li>Animations</li>
+            <li>Responsive Design</li>
+        </ul>
+    </div>
+
+    <!-- JavaScript Section -->
+    <div class="section" id="js">
+        <h2>JavaScript Topics</h2>
+        <ul>
+            <li>Variables (var, let, const)</li>
+            <li>Functions</li>
+            <li>Events</li>
+            <li>DOM Manipulation</li>
+            <li>Loops</li>
+            <li>Conditions</li>
+            <li>Arrays & Objects</li>
+        </ul>
+
+        <button onclick="showMessage()">Click Me For Checking</button>
+        <p id="output"></p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Web Tutorial | Learn & Grow 🚀</p>
+</footer>
+
+<script>
+    function showMessage() {
+        document.getElementById("output").innerText = "JavaScript is working!";
+    }
+</script>
+
+</body>
+</html>
